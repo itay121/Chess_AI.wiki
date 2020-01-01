@@ -8,4 +8,4 @@ For running this project you must had all the following files and modules:
 7. chess_eval.py (The eval function of the AI)
 8. all the pictures of the pieces, the clock and the board.
 
-For running the project on your computer you need to change the comp paths in chess_display.py and chess_data.py
+For running the project on your computer you also need to change the comp paths in chess_display.py.
