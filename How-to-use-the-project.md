@@ -1,5 +1,5 @@
 For running this project you must had all the following files and modules:
-1. python (Must include os, importlib, math)
+1. python
 2. pygame
 3. json
 4. chess_display.py (main + display)
